@@ -1,0 +1,25 @@
+* About
+
+Floppy disk drive emulator based on [[https://github.com/SukkoPera/OpenFlops][OpenFlops]], intended to run [[https://github.com/keirf/flashfloppy][FlashFloppy]]. KiCad schematic & PCB.
+
+[[flopxr.png?raw=true]]
+
+* Features
+
+- Compact, sub 100mm-by-100mm PCB eligible for cheapskate pricing from fabricators
+- Display and rotary encoder mounted to front-facing PCB (no cabling or bezel required)
+- Slim, 3D-printable mounting brackets with standard bottom-facing hole pattern
+
+* Status
+
+Revision 1 PCB tested working.
+
+* Credits
+
+Circuit design inspired by SukkoPera's [[https://github.com/SukkoPera/OpenFlops][OpenFlops]]. ❤️💾
+
+* License
+
+Circuit schematic and PCB layout are licensed under CERN-OHL-S v2.
+
+See [[LICENSE.txt]].

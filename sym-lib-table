@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "flopxr")(type "KiCad")(uri "${KIPRJMOD}/flopxr.kicad_sym")(options "")(descr ""))
+)
