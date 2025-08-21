@@ -3161,7 +3161,7 @@
 		(at 166.7 92.7 -90)
 		(descr "http://www.bourns.com/docs/Product-Datasheets/pec12R.pdf")
 		(property "Reference" "SW1"
-			(at 0 -8.825 180)
+			(at 0 -8.825 0)
 			(layer "F.SilkS")
 			(uuid "05e6b450-be7f-4986-a031-e42980f0eca6")
 			(effects
@@ -3914,7 +3914,7 @@
 			(uuid "24aa3cae-3465-48d6-b563-3f56f3cda755")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_HC49-SD.wrl"
+		(model "${WIN_3DMODEL_DIR}/Crystal_SMD_HC49-SD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11577,7 +11577,7 @@
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J4"
-			(at 0 -10.475 180)
+			(at 0 -10.475 0)
 			(layer "B.SilkS")
 			(uuid "16a9c228-e832-43c9-ad14-542bf59dcce7")
 			(effects
@@ -11629,7 +11629,7 @@
 			)
 		)
 		(property "critical" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "20f50f67-895e-4f37-a38a-c740bcd628bc")
@@ -11642,7 +11642,7 @@
 			)
 		)
 		(property "digikey_pn" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "dd9f2cf6-e577-4597-93da-387cd644a148")
@@ -11655,7 +11655,7 @@
 			)
 		)
 		(property "dnp" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "84179c13-28a6-441a-a0f8-f809f878db47")
@@ -11668,7 +11668,7 @@
 			)
 		)
 		(property "extval" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0ef364ab-51be-48b3-9a3f-1a5a9f189443")
@@ -11681,7 +11681,7 @@
 			)
 		)
 		(property "lcsc_pn" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0b53bf9c-1667-48bb-a47e-b10f6b105f7e")
@@ -11694,7 +11694,7 @@
 			)
 		)
 		(property "manf" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ed152b07-f1e5-4139-a626-03017e2d4c52")
@@ -11707,7 +11707,7 @@
 			)
 		)
 		(property "mouser_pn" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "752734f8-1343-4041-bd42-c3600a486dcd")
@@ -11720,7 +11720,7 @@
 			)
 		)
 		(property "mpn" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8fc26014-9112-4458-9c28-53148294b606")
@@ -11733,7 +11733,7 @@
 			)
 		)
 		(property "notes" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "247a9be1-dd82-4925-9abf-cb8e70a20b0e")
@@ -11746,7 +11746,7 @@
 			)
 		)
 		(property "package" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6c0a7a0b-4129-4799-a0a6-76aa6f1847e5")
@@ -11759,7 +11759,7 @@
 			)
 		)
 		(property "source" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b413ec30-08a5-413b-ba8e-f5efe800fa0d")
@@ -11772,7 +11772,7 @@
 			)
 		)
 		(property "type" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "128a0609-f603-4201-8bb7-3ab3102e8d42")
